@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Ricardo Bello Peixoto</title>
+    <!-- Vincula o arquivo de estilos CSS criado no Passo 2 -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- MENU DE NAVEGAÇÃO SUPERIOR -->
+    <nav class="menu-navegacao">
+        <div class="menu-container">
+            <span class="logo">Ricardo Bello Peixoto.</span>
+            <!-- Links com '#' apontam para as âncoras (IDs) na mesma página -->
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- SEÇÃO 1: SOBRE MIM -->
+    <section id="sobre" class="secao-conteudo">
+        <div class="conteudo-container">
+            <h1>Sobre Mim</h1>
+            <p>Olá! Meu nome é Ricardo Bello Peixoto, tenho 49 anos, estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Internacional UNINTER, polo Niterói, Rio de Janeiro.</p>
+            <p>Sou entusiasta da tecnologia e do desenvolvimento de softwares. Busco constantemente aprimorar minhas habilidades em arquitetura de sistemas e criação de interfaces funcionais para o usuário final.</p>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 2: FORMAÇÃO E EXPERIÊNCIA -->
+    <section id="formacao" class="secao-conteudo fundo-alternativo">
+        <div class="conteudo-container">
+            <h1>Formação e Experiência</h1>
+            
+            <!-- Nova caixa contêiner para alinhar os lados -->
+            <div class="grade-formacao">
+                
+                <!-- Coluna da Esquerda: Acadêmico -->
+                            <!-- Caixa contêiner para alinhar os lados -->
+            <div class="grade-formacao">
+                
+                <!-- Coluna da Esquerda: Formação Acadêmica e de Gestão -->
+                <div class="coluna-formacao">
+                    <div class="card-item">
+                        <h3>Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
+                        <p class="subtitulo">Centro Universitário Internacional UNINTER</p>
+                        <p class="detalhe">Em andamento | Previsão de Conclusão: Março de 2028</p>
+                    </div>
+                    
+                    <div class="card-item">
+                        <h3>Ensino Médio Técnico em Contabilidade</h3>
+                        <p class="subtitulo">Formação Técnica Profissionalizante</p>
+                        <p class="detalhe">Concluído</p>
+                    </div>
+
+                    <div class="card-item">
+                        <h3>Idiomas</h3>
+                        <p>Português (Nativo) e Inglês Técnico para TI.</p>
+                    </div>
+                </div>
+
+                <!-- Coluna da Direita: Formação Técnica, Tecnológica e Militar -->
+                <div class="coluna-formacao">
+                    <div class="card-item">
+                        <h3>Militar do Corpo de Fuzileiros Navais</h3>
+                        <p class="subtitulo">Marinha do Brasil</p>
+                        <p class="detalhe">Ingresso: Junho de 1996 | Faltando meses para transferência à Reserva</p>
+                    </div>
+
+                    <div class="card-item">
+                        <h3>Curso de Supervisor de Rede Linux</h3>
+                        <p class="subtitulo">CIAA - Centro de Instrução Almirante Alexandrino (Marinha do Brasil)</p>
+                        <p class="detalhe">Especialização Técnica em TI</p>
+                    </div>
+
+                    <div class="card-item">
+                        <h3>Técnico em Telecomunicações</h3>
+                        <p class="subtitulo">Formação Técnica Profissionalizante</p>
+                        <p class="detalhe">Concluído</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SEÇÃO 3: PORTFÓLIO -->
+    <section id="portfolio" class="secao-conteudo">
+        <div class="conteudo-container">
+            <h1>Portfólio</h1>
+            <p>Projetos desenvolvidos em ambiente acadêmico:</p>
+            <div class="grid-projetos">
+                <div class="projeto-card">
+                    <h4>Website Portfólio Pessoal</h4>
+                    <p>Interface responsiva criada com HTML5, CSS3 estrutural e JavaScript puro para a disciplina de Fundamentos da Programação Web.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 4: CONTATO -->
+    <section id="contato" class="secao-conteudo fundo-alternativo">
+        <div class="conteudo-container">
+            <h1>Contato</h1>
+            <p>Preencha os campos abaixo para simular o envio de uma mensagem:</p>
+            
+            <!-- Formulário estruturado com ID para captura do JavaScript -->
+            <form id="formulario-contato" class="form-estrutura">
+                <div class="campo-grupo">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome">
+                </div>
+                
+                <div class="campo-grupo">
+                    <label for="email">E-mail:</label>
+                    <input type="text" id="email" placeholder="usuario@dominio.com">
+                </div>
+                
+                <div class="campo-grupo">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+                </div>
+                
+                <button type="submit" class="botao-enviar">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <p>&copy; 2026 - Ricardo Bello Peixoto - UNINTER, polo Niterói/RJ</p>
+    </footer>
+
+    <!-- Vincula a lógica JavaScript que criaremos no Passo 3 -->
+    <script src="script.js"></script>
+</body>
+</html>
